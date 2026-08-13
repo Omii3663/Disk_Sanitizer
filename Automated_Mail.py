@@ -18,7 +18,7 @@ def SendMail(Totalfiles,DuplicateFiles,DeletedFiles,ListDuplicateChecksum,Comple
     #app password
     app_password=os.getenv("Sender_Password")
 
-    receiver_mail = ["kolteomkar2003@gmail.com",'kolteashwini2001@gmail.com']
+    receiver_mail = ["kolteomkar2003@gmail.com",'ashwinikolte009@gmail.com']
 
     subject = ("Duplicate File Remover Report ")
 
@@ -47,8 +47,8 @@ def SendMail(Totalfiles,DuplicateFiles,DeletedFiles,ListDuplicateChecksum,Comple
     msg["Subject"] = subject
 
     msg.set_content(body)
-    smtp = smtplib.SMTP_SSL("smtp.gmail.com",465)
-    fobj = open("Log.txt","rb")
+    smtp = smtplib.SMTP_SSL("smtp.gmail.com", 465)
+    fobj = open("LogActivity.txt","rb")
     fileData = fobj.read()
     fobj.close()
 

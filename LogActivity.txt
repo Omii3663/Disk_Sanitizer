@@ -1,0 +1,40 @@
+----------------------------------------
+Total File Count is 7
+Duplicate File Count: 6
+Deleted File Count is: 3
+Duplicate CheckSums are: 9cf61383e468736303ef3baf99fba29c, 63c48f0f52158d28ab52b555d4dc6c43, 28f35476af08ba7d170529ec46484b98, 
+Total Time Taken is: 0.0057 Seconds
+Created At: 13-08-26 ,12:45:25
+
+----------------------------------------
+Total File Count is 7
+Duplicate File Count: 6
+Deleted File Count is: 3
+Duplicate CheckSums are: 9cf61383e468736303ef3baf99fba29c, 63c48f0f52158d28ab52b555d4dc6c43, 28f35476af08ba7d170529ec46484b98, 
+Total Time Taken is: 0.0058 Seconds
+Created At: 13-08-26 ,12:49:36
+
+----------------------------------------
+Total File Count is 4
+Duplicate File Count: 0
+Deleted File Count is: 0
+Duplicate CheckSums are: 
+Total Time Taken is: 0.0017 Seconds
+Created At: 13-08-26 ,12:52:12
+
+----------------------------------------
+Total File Count is 7
+Duplicate File Count: 6
+Deleted File Count is: 3
+Duplicate CheckSums are: 9cf61383e468736303ef3baf99fba29c, 63c48f0f52158d28ab52b555d4dc6c43, 28f35476af08ba7d170529ec46484b98, 
+Total Time Taken is: 0.0065 Seconds
+Created At: 13-08-26 ,12:52:49
+
+----------------------------------------
+Total File Count is 7
+Duplicate File Count: 6
+Deleted File Count is: 3
+Duplicate CheckSums are: 9cf61383e468736303ef3baf99fba29c, 63c48f0f52158d28ab52b555d4dc6c43, 28f35476af08ba7d170529ec46484b98, 
+Total Time Taken is: 0.0109 Seconds
+Created At: 13-08-26 ,12:54:25
+
